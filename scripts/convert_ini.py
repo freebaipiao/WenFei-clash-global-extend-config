@@ -230,11 +230,10 @@ def main():
     args = parser.parse_args()
     source = args.source_dir.resolve()
     output = args.output_dir.resolve()
+    missing = [name for name in SOURCE_FILES if not (source / name).is_file()]
+    if missing:
+        raise ValueError(f"Missing required upstream files: {', '.join(missing)}")
     inputs = {name: (source / name).read_text(encoding="utf-8-sig") for name in SOURCE_FILES}
-    actual_ini = {path.name for path in source.glob("*.ini")}
-    expected_ini = {f"{name}.ini" for name in PROFILES}
-    if actual_ini != expected_ini:
-        raise ValueError(f"Expected exactly four INI files, found {sorted(actual_ini)}")
     if (source / ".git").exists():
         sha = subprocess.check_output(
             ["git", "-C", str(source), "rev-parse", "HEAD"], text=True

@@ -26,13 +26,13 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Check out the generated configuration branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: ver.jiahao
           path: target
 
       - name: Check out the upstream codex branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           repository: freebaipiao/clashconfig
           ref: codex
@@ -40,7 +40,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
