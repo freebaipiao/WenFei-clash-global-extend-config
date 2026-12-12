@@ -1,13 +1,13 @@
 {
   "repository": "freebaipiao/clashconfig",
   "branch": "codex",
-  "commit": "300fe2187536c2a9364f2fa78601d2dfc363400b",
+  "commit": "c6eb8ec997396191268f8899b77797f3e7e034c4",
   "files": {
     "config.ini": "f5ef66a999e60b216c22871be0f0ffc591945eab2de6a4ce1bb942d46eb7ecd9",
     "no_rate_config.ini": "7de6fcdf73c2edeb0b6043cdd23f4fbc0876a16d2b85c1d78f7c906c3d6ecd0b",
     "no_dns_override.ini": "de86aa742dff030b3543e3e31ad23a7e481931809df509a868cde6834a71c24b",
     "no_dns_override_no_rate.ini": "82dd5fd08ef5b14b7e5e520a1098cda7e0dd62523e06ade63e164756c2e784dc",
-    "clash-base.yml": "6052da104dc617398aaad6242d2a9fa1acca7bdda7ce6bd0cbaaabbb9b901c73",
+    "clash-base.yml": "668ad6344b50aa35bfb509dffca7c5894c2f681a63e9b6b8637a83104bc149ce",
     "steam-download.list": "d3fe345163fa03d2b244e557ac3edaa84a7e7a1ed5b234700223678a5054f48a",
     "download-process.list": "044dc1e81fab4ac8e11e5e5933eed7b7cef78f2dba89435c64d72f5606019e69",
     "ai-services.list": "f0b5c7f66f2d65690b3a261cdf32161a8922945c0a58df2426b289e4e712dd2c",
